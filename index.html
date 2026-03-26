@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata Diri</title>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom, #ffe4ec, #fff0f5);
+            margin: 0;
+            animation: fadeIn 2s;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        header {
+            background-color: #ffb6c1;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        nav {
+            background-color: #ffc0cb;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            margin: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff69b4;
+            transform: scale(1.2);
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            animation: slideUp 1.5s;
+        }
+
+        @keyframes slideUp {
+            from {transform: translateY(50px); opacity: 0;}
+            to {transform: translateY(0); opacity: 1;}
+        }
+
+        h2 {
+            color: #ff69b4;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 50%;
+            display: block;
+            margin: auto;
+            border: 5px solid pink;
+        }
+
+        .cute-box {
+            background-color: #fff0f5;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        a {
+            color: #ff69b4;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #ff1493;
+        }
+
+        footer {
+            background-color: #ffb6c1;
+            text-align: center;
+            padding: 10px;
+            color: white;
+        }
+
+        .marquee {
+            color: #ff69b4;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<header>
+    <h1>⋆｡˚꒰ঌ BIODATA DIRI ໒꒱˚｡⋆</h1>
+    <marquee class="marquee">ֹ ⑅᜔ ׄ ݊ ݂ Welcome to Chaecha's Website ۪ ֹ ᮫</marquee>
+</header>
+
+<nav>
+    <a href="#About">About</a>
+    <a href="#Study Program">Study Program</a>
+    <a href="#Contact">Contact</a>
+
+    <!-- Tombol Music -->
+    <span id="playMusic" style="cursor: pointer; color: white; font-weight: bold;">
+        ▶ Play Music
+    </span>
+
+    <!-- Audio (disembunyikan) -->
+    <audio id="musik" loop>
+        <source src="MUSIC CUTE.mp3" type="audio/mpeg">
+    </audio>
+</nav>
+
+<script>
+    const musik = document.getElementById("musik");
+    const tombol = document.getElementById("playMusic");
+
+    let isPlaying = false;
+
+    tombol.addEventListener("click", function() {
+        if (!isPlaying) {
+            musik.play();
+            tombol.textContent = "⏸ Pause Music";
+            isPlaying = true;
+        } else {
+            musik.pause();
+            tombol.textContent = "▶ Play Music";
+            isPlaying = false;
+        }
+    });
+</script>
+
+<script>
+    const musik = document.getElementById("musik");
+    const tombol = document.getElementById("playMusic");
+
+    tombol.addEventListener("click", function() {
+        musik.play();
+    });
+</script>
+
+<section id="About">
+    <h2>🧕 ABOUT ME</h2>
+
+    <img src="PICT AEZYA.jpeg" alt="Foto Saya">
+
+    <div class="cute-box">
+        <ul>
+            <li><b>Nama:</b> Aezya Annisa Bulu</li>
+            <li><b>Tempat, Tanggal Lahir:</b> Bajang, 28 Agustus 2006</li>
+            <li><b>Alamat:</b> Bulukumba, Sulawesi Selatan</li>
+            <li><b>Hobi:</b> Membaca, mendengarkan musik, foto aesthetic, dan self-care</li>
+        </ul>
+
+        <p class="deskripsi">
+        Hii~ Saya sedang berada dalam perjalanan sebagai mahasiswa Agribisnis Peternakan, belajar, berkembang, dan menemukan makna di setiap langkah ૮꒰˶ᵔ ᵕ ᵔ˶꒱ა 🌷
+    </p>
+</div>
+
+<section id="Study Program">
+    <h2>📚 STUDY PROGRAM</h2>
+
+    <div class="cute-box">
+        <p><b>Program Studi:</b> Agribisnis Peternakan</p>
+
+        <p><b>Deskripsi:</b><br>
+        Program studi agribisnis peternakan mempelajari manajemen usaha peternakan, produksi ternak, serta bisnis peternakan.</p>
+
+        <p><b>Alasan:</b><br>
+        Saya memilih program studi Agribisnis Peternakan bukan karena tujuan awal, melainkan karena keadaan yang mengarahkan saya ke bidang ini. Seiring berjalannya waktu, saya mulai menjalani dan memahami proses pembelajaran di dalamnya. Dalam perjalanan tersebut, saya juga dipertemukan dengan orang-orang baik yang memberikan dukungan, sehingga saya semakin termotivasi untuk berkembang dan menjalani pilihan ini dengan penuh tanggung jawab.💕</p>
+    </div>
+</section>
+
+<section id="Contact">
+    <h2>📱 CONTACT</h2>
+
+    <div class="cute-box">
+        <ul>
+            <li><b>Email:</b> 
+                <a href="mailto:aezyaannisab@gmail.com">aezyaannisab@gmail.com</a>
+            </li>
+
+            <li><b>Instagram:</b> 
+                <a href="https://www.instagram.com/ezyacha_?igsh=MTZ0bzR5bjFlc3M2Yw==" target="_blank">
+                    @ezyacha_
+                </a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>🌷 ִ ࣪ ˖ ࣪ thank you for visiting ! ᰔ ִ ׄ 🌷</p>
+</footer>
+
+</body>
+</html>
